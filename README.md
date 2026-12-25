@@ -2,7 +2,7 @@
   <img src="banner.gif" alt="A lone climber on a snowy ridge, facing a mountain at night" width="100%">
 </p>
 
-# Hi, I'm Yusuf Eren
+# Hi, I'm Eren
 
 Computer Programming student at Pamukkale University, Türkiye. I build Minecraft mods, games and mobile apps.
 
